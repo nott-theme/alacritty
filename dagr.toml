@@ -1,0 +1,35 @@
+# NOTT Dagr
+[colors]
+draw_bold_text_with_bright_colors = true
+
+[colors.primary]
+background = "#FFFFFF"
+foreground = "#17171B"
+
+[colors.cursor]
+cursor = "#F43F5E"
+text = "#FFFFFF"
+
+[colors.selection]
+background = "#E0DBFC"
+text = "#17171B"
+
+[colors.normal]
+black = "#DFDFE3"
+red = "#D33E0D"
+green = "#0D7C59"
+yellow = "#8E6C0B"
+blue = "#3764CD"
+magenta = "#BC1F4F"
+cyan = "#137C96"
+white = "#17171B"
+
+[colors.bright]
+black = "#5B697B"
+red = "#B73509"
+green = "#09684B"
+yellow = "#795C08"
+blue = "#2450BD"
+magenta = "#A20A41"
+cyan = "#0A6A80"
+white = "#000000"

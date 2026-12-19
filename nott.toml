@@ -1,0 +1,35 @@
+# NOTT Nótt
+[colors]
+draw_bold_text_with_bright_colors = true
+
+[colors.primary]
+background = "#151517"
+foreground = "#ECECF0"
+
+[colors.cursor]
+cursor = "#F43F5E"
+text = "#151517"
+
+[colors.selection]
+background = "#37324E"
+text = "#ECECF0"
+
+[colors.normal]
+black = "#2B2B2F"
+red = "#FD7D55"
+green = "#71E5AC"
+yellow = "#F6D768"
+blue = "#99C1FD"
+magenta = "#FD86A6"
+cyan = "#61EDED"
+white = "#ECECF0"
+
+[colors.bright]
+black = "#828FA1"
+red = "#FD9C7E"
+green = "#7DF9BC"
+yellow = "#FEEBA7"
+blue = "#B6D3FE"
+magenta = "#FDA5BA"
+cyan = "#7DFEFE"
+white = "#FFFFFF"
