@@ -1,0 +1,35 @@
+# NOTT Rökkr
+[colors]
+draw_bold_text_with_bright_colors = true
+
+[colors.primary]
+background = "#242424"
+foreground = "#EEEEEE"
+
+[colors.cursor]
+cursor = "#F43F5E"
+text = "#242424"
+
+[colors.selection]
+background = "#423C5D"
+text = "#EEEEEE"
+
+[colors.normal]
+black = "#363636"
+red = "#FD7D55"
+green = "#71E5AC"
+yellow = "#F6D768"
+blue = "#99C1FD"
+magenta = "#FD86A6"
+cyan = "#61EDED"
+white = "#EEEEEE"
+
+[colors.bright]
+black = "#8F9CAE"
+red = "#FD9C7E"
+green = "#7DF9BC"
+yellow = "#FEEBA7"
+blue = "#B6D3FE"
+magenta = "#FDA5BA"
+cyan = "#7DFEFE"
+white = "#FFFFFF"
